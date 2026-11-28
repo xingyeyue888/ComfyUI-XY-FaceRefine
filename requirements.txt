@@ -1,0 +1,10 @@
+# 运行本节点包需要（按需安装，ComfyUI 内置 torch/cv2/numpy 通常已满足）
+numpy
+opencv-python
+scipy
+ultralytics          # 人脸检测（face_yolov8m.pt）
+scenedetect>=0.7     # ② 的 auto 切镜
+# 参考图身份锁定（② 里 identity=reference_identity / ccip 时需要）
+insightface
+onnxruntime          # 有 CUDA 就装 onnxruntime-gpu
+imgutils             # 仅 ccip 模式需要
