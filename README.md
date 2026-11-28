@@ -52,7 +52,7 @@
    <ComfyUI>/python/python.exe -m pip install -r ComfyUI-XY-FaceRefine/requirements.txt
    ```
 4. **模型**：按下表放进 `ComfyUI/models/`，目录结构别改。
-5. **工作流**：拖 `workflow/H3Viggle+VOSR2小脸修复.json` 进 ComfyUI，接上原视频与参考图即可。
+5. **工作流**：把仓库里的 `workflows/H3Viggle+VOSR2小脸修复.json` 拖进 ComfyUI 窗口打开，接上原视频与参考图即可。
 
 ## 4. 模型与许可
 
